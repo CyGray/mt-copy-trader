@@ -1,10 +1,14 @@
-# ByTrader: Automated Telegram to Bybit Crypto Copy Trading System
+# ByTrader
 
 ByTrader is an automated cryptocurrency trading system designed to bridge Telegram signal channels with Bybit Unified Trading Accounts (USDT Perpetuals). It listens to private signal channels via MTProto user sessions, extracts structured trading parameters, and executes orders with dynamic risk management and automated position management.
 
 The system includes a mobile-first Next.js web dashboard for real-time monitoring, analytics, configuration, and emergency control.
 
 ---
+
+## Operational scope
+
+This is developer-facing trading automation source, not a hosted trading service or a promise of financial performance. Use isolated development credentials and simulated or supported test environments before considering any live integration. Keep exchange keys, Telegram sessions and private signal data outside source control.
 
 ## Key Features
 
@@ -174,4 +178,4 @@ Key environment variables defined in `.env.example`:
 
 ## License
 
-Private and proprietary. All rights reserved.
+Proprietary source, publicly viewable. All rights reserved. No additional license to use, modify, or redistribute the code is granted. Third-party components retain their original terms.
